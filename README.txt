@@ -71,7 +71,7 @@ Please make sure the dataset path is correct before running the program.
 
 6. How to run the program
 
-Open a terminal in the project root directory and run one of the following commands.
+Open a terminal in the project root directory and run one of the following pretrain commands, warning: this commands are all used to pretrain the model, if you wanner to evaluate, please go to the "downstream" folder to look at the details.
 
 (1) Train MAE
 python train.py \
