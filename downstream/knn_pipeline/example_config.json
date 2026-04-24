@@ -1,0 +1,49 @@
+{
+  "data": {
+    "train_root": "/home/xyc/GNN_FFFFFF/base/GT/datasets/Fruits Original",
+    "test_root": null,
+    "use_same_dataset_for_train_test": true,
+    "batch_size": 128,
+    "num_workers": 4,
+    "resize_size": 256,
+    "crop_size": 224,
+    "quality_mode": "binary",
+    "return_path": false,
+    "verbose": true
+  },
+  "backbone": {
+    "ckpt_path": "/home/xyc/GNN_FFFFFF/base/GT/outputs/ssl_pretrain/checkpoints/byol.ckpt",
+    "algo": "BYOL",
+    "device": "cuda",
+    "l2_normalize": true
+  },
+  "knn": {
+    "fruit_k": 50,
+    "quality_k": 30,
+    "two_stage_fruit_k": 50,
+    "two_stage_quality_k": 30,
+    "min_neighbors": 5,
+    "temperature": 0.07,
+    "exclude_self": true
+  },
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./outputs/knn_pipeline",
+    "embedding_method": "pca",
+    "plot_gt_scatter": true,
+    "plot_pred_scatter": true,
+    "plot_label_distribution": true,
+    "plot_confidence_histogram": true,
+    "plot_confusion_matrix": true
+  },
+  "experiments": {
+    "run_fruit_knn": true,
+    "run_quality_knn": true,
+    "run_two_stage_knn": true
+  },
+  "runtime": {
+    "seed": 42,
+    "save_features": false,
+    "save_records": true
+  }
+}
