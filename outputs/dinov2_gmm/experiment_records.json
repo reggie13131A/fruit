@@ -1,0 +1,369 @@
+[
+  {
+    "experiment_name": "combined_label_k=10",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 10,
+    "metrics": {
+      "acc": 0.5862711378618516,
+      "ari": 0.49230753963290746,
+      "nmi": 0.6483348340168543,
+      "silhouette": 0.15720024704933167,
+      "davies_bouldin": 2.1061408961058308,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 10,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 41.05121184747212
+    }
+  },
+  {
+    "experiment_name": "combined_label_random_init_k=10",
+    "clusterer_name": "kmeans[random]",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 10,
+    "metrics": {
+      "acc": 0.5134709085697907,
+      "ari": 0.45336268957563797,
+      "nmi": 0.6033003793161086,
+      "silhouette": 0.15594066679477692,
+      "davies_bouldin": 1.9943182597743907,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 10,
+      "init": "random",
+      "n_init": 10,
+      "max_iter": 300,
+      "random_state": 42,
+      "inertia": 1533.792724609375
+    }
+  },
+  {
+    "experiment_name": "fruit_only_k=5",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 5,
+    "metrics": {
+      "acc": 0.6546288334766409,
+      "ari": 0.5701906351569364,
+      "nmi": 0.6548921715257524,
+      "silhouette": 0.17466481029987335,
+      "davies_bouldin": 2.1401533533349943,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 5,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 38.491704680378696
+    }
+  },
+  {
+    "experiment_name": "quality_only_k=2",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.5065921467469189,
+      "ari": -0.00032718323092721674,
+      "nmi": 2.7300987874158774e-05,
+      "silhouette": 0.14732696115970612,
+      "davies_bouldin": 2.2559621487443615,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 34.50629118924147
+    }
+  },
+  {
+    "experiment_name": "oracle_quality_inside_Apple",
+    "clusterer_name": "gmm",
+    "n_samples": 1395,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.5290322580645161,
+      "ari": -0.0031290369080931362,
+      "nmi": 0.06825947472247423,
+      "silhouette": 0.21632793545722961,
+      "davies_bouldin": 1.9482630742289375,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 38.69951437783469
+    }
+  },
+  {
+    "experiment_name": "oracle_quality_inside_Banana",
+    "clusterer_name": "gmm",
+    "n_samples": 1381,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.7900072411296162,
+      "ari": 0.3355877551524848,
+      "nmi": 0.3567637888371963,
+      "silhouette": 0.20831573009490967,
+      "davies_bouldin": 1.7813667393120622,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 39.56803252288589
+    }
+  },
+  {
+    "experiment_name": "oracle_quality_inside_Grape",
+    "clusterer_name": "gmm",
+    "n_samples": 1400,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.9057142857142857,
+      "ari": 0.6580205201161534,
+      "nmi": 0.569322512969157,
+      "silhouette": 0.1271338164806366,
+      "davies_bouldin": 2.7052531933583857,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 47.18658856647247
+    }
+  },
+  {
+    "experiment_name": "oracle_quality_inside_Mango",
+    "clusterer_name": "gmm",
+    "n_samples": 1393,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.7839195979899497,
+      "ari": 0.32131168010066335,
+      "nmi": 0.40480931150646093,
+      "silhouette": 0.2101874202489853,
+      "davies_bouldin": 1.7465081604528196,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 40.11876596747093
+    }
+  },
+  {
+    "experiment_name": "oracle_quality_inside_Orange",
+    "clusterer_name": "gmm",
+    "n_samples": 1409,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.6430092264017033,
+      "ari": 0.08011928038077973,
+      "nmi": 0.1303530319123951,
+      "silhouette": 0.15888136625289917,
+      "davies_bouldin": 2.382201539790265,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 45.18449896231518
+    }
+  },
+  {
+    "experiment_name": "oracle_per_fruit_quality_summary",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.730151905990255,
+      "ari": 0.27812921295187004,
+      "nmi": 0.3056077773963749,
+      "silhouette": 0.18402174803009003,
+      "davies_bouldin": 2.1144535344391415,
+      "extra": {}
+    },
+    "extra": {
+      "summary": true
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage1_fruit",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 5,
+    "metrics": {
+      "acc": 0.6546288334766409,
+      "ari": 0.5701906351569364,
+      "nmi": 0.6548921715257524,
+      "silhouette": 0.17466481029987335,
+      "davies_bouldin": 2.1401533533349943,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 5,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 38.491704680378696
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage2_cluster_0_Banana",
+    "clusterer_name": "gmm",
+    "n_samples": 1179,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.9516539440203562,
+      "ari": 0.809072275331977,
+      "nmi": 0.6848453779600465,
+      "silhouette": 0.14490649104118347,
+      "davies_bouldin": 2.088567191033544,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 38.15760205756389
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage2_cluster_1_Mango",
+    "clusterer_name": "gmm",
+    "n_samples": 984,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.9857723577235772,
+      "ari": 0.9438420336281161,
+      "nmi": 0.9011534058450601,
+      "silhouette": 0.1760246455669403,
+      "davies_bouldin": 2.0410347532519686,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 42.312965564722134
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage2_cluster_2_Apple",
+    "clusterer_name": "gmm",
+    "n_samples": 2442,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.5118755118755118,
+      "ari": 0.0001776276040600439,
+      "nmi": 0.00025102305681869283,
+      "silhouette": 0.11170659214258194,
+      "davies_bouldin": 2.7595163945689887,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 41.41876208470435
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage2_cluster_3_Orange",
+    "clusterer_name": "gmm",
+    "n_samples": 993,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.7411883182275931,
+      "ari": 0.0025949835461128563,
+      "nmi": 6.653949937222618e-05,
+      "silhouette": 0.2234516441822052,
+      "davies_bouldin": 1.6762805949012303,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 41.63950837051581
+    }
+  },
+  {
+    "experiment_name": "two_stage_stage2_cluster_4_Grape",
+    "clusterer_name": "gmm",
+    "n_samples": 1380,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.9094202898550725,
+      "ari": 0.6700680108508708,
+      "nmi": 0.5771223456867818,
+      "silhouette": 0.12353882938623428,
+      "davies_bouldin": 2.739015888312156,
+      "extra": {}
+    },
+    "extra": {
+      "n_clusters": 2,
+      "covariance_type": "full",
+      "n_init": 10,
+      "random_state": 42,
+      "lower_bound": 47.49139865007276
+    }
+  },
+  {
+    "experiment_name": "predicted_two_stage_summary",
+    "clusterer_name": "gmm",
+    "n_samples": 6978,
+    "n_features": 32,
+    "n_clusters": 2,
+    "metrics": {
+      "acc": 0.7642591000286615,
+      "ari": 0.4027430802452097,
+      "nmi": 0.357018567073921,
+      "silhouette": 0.144627625310052,
+      "davies_bouldin": 2.3866332054419104,
+      "extra": {}
+    },
+    "extra": {
+      "summary": true
+    }
+  }
+]

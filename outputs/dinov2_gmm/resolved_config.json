@@ -1,0 +1,56 @@
+{
+  "data": {
+    "data_root": "/home/xyc/GNN_FFFFFF/base/GT/datasets/FruitsOriginal",
+    "quality_mode": "binary",
+    "batch_size": 128,
+    "num_workers": 4,
+    "resize_size": 256,
+    "crop_size": 224,
+    "return_path": false,
+    "verbose": true
+  },
+  "backbone": {
+    "ckpt_path": "/home/xyc/GNN_FFFFFF/base/GT/outputs/ssl_pretrain/dinov2_vit_base_patch16_224/checkpoints/dinov2.ckpt",
+    "algo": "DINOV2",
+    "device": "cuda",
+    "l2_normalize": true
+  },
+  "reduction": {
+    "name": "pca",
+    "n_components": 32,
+    "random_state": 42,
+    "params": {}
+  },
+  "cluster": {
+    "name": "gmm",
+    "params": {
+      "n_init": 10,
+      "random_state": 42
+    }
+  },
+  "visualization": {
+    "enabled": true,
+    "output_dir": "./outputs/dinov2_gmm",
+    "reducer_name": "pca",
+    "reducer_n_components": 2,
+    "reducer_random_state": 42,
+    "reducer_params": {},
+    "plot_gt_scatter": true,
+    "plot_pred_scatter": true,
+    "plot_distribution": true,
+    "plot_feature_hist": true
+  },
+  "experiments": {
+    "combined_label": true,
+    "combined_random_init": true,
+    "fruit_only": true,
+    "quality_only": true,
+    "oracle_per_fruit_quality": true,
+    "predicted_two_stage": true
+  },
+  "runtime": {
+    "seed": 42,
+    "save_features": false,
+    "save_records": true
+  }
+}
