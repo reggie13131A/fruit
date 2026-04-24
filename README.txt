@@ -1,9 +1,6 @@
 Project Title:
 A Closer Look at Unsupervised Evaluation of Self-Supervised Representations for Fruit Quality Classification
 
-Top-level Folder:
-Zeng_Wenfeng
-
 
 1. Project structure
 
