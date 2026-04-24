@@ -1,0 +1,16 @@
+joblib==1.4.2
+kagglehub==1.0.0
+lightly==1.5.22
+matplotlib==3.10.8
+numpy==2.4.4
+pandas==3.0.2
+Pillow==12.2.0
+pytorch_lightning==2.6.0
+scikit_learn==1.8.0
+scipy==1.17.1
+seaborn==0.13.2
+timm==1.0.26
+torch==2.6.0
+torchvision==0.21.0
+tqdm==4.67.1
+umap_learn==0.5.11
